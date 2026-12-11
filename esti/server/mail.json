@@ -1,0 +1,8 @@
+{
+  "host": "smtp.gmail.com",
+  "port": 587,
+  "user": "diannamariebustamante@gmail.com",
+  "pass": "Diannamarie123y",
+  "from": "esti-portal <diannamariebustamante@gmail.com>",
+  "serverUrl": "http://localhost:4000"
+}
